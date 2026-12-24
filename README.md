@@ -148,7 +148,7 @@ Os pontos de entrada [applications/](applications/), [esp32-esp8266/](esp32-esp8
 | Integrante | GitHub | Responsabilidade atribuída |
 |---|---|---|
 | João Henrique R. V. de Oliveira | [@jhrvo0](https://github.com/jhrvo0) | Representação e coordenação do projeto |
-| Antônio Jose Paes de Andrade Junior | [@AntonioPaess](https://github.com/AntonioPaess) | Hardware, sensores e montagem |
+| Antônio Jose Paes de Andrade Junior | [@AntonioPaess](https://github.com/AntonioPaess) | Aprendizado de máquina: coleta das 18.505 leituras reais, treino e avaliação com dados reais; apoio em hardware e montagem |
 | Marco Antônio Maciel | [@oMarcoMaciel](https://github.com/oMarcoMaciel) | Aprendizado de máquina e avaliação dos modelos |
 | Jorge Dias | [@Jorgedias96](https://github.com/Jorgedias96) | Interface e experiências interativas |
 | João Pedro Rodrigues | [@Joaopdornelas](https://github.com/Joaopdornelas) | Comunicação e integração Wi-Fi/MQTT (só Sistemas Embarcados) |
